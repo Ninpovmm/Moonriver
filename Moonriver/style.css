@@ -1,0 +1,2 @@
+*{margin:0}body{overflow:hidden;background:#060417}canvas{width:100%;height:100dvh;display:block;touch-action:manipulation;cursor:crosshair}
+button{position:fixed;right:10px;bottom:max(10px,env(safe-area-inset-bottom));background:none;border:0;color:#ffe4e9;font:14px monospace;text-shadow:0 1px 3px #090317;padding:12px;cursor:pointer}
